@@ -1,0 +1,249 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f9;
+    color: #263449;
+}
+
+header {
+    background-color: white;
+    padding: 20px 40px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+header h1 {
+    color: #263449;
+    font-size: 28px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav button {
+    background-color: #eef2f8;
+    color: #34465e;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #34465e;
+    color: white;
+}
+
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#pesquisa {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: white;
+}
+
+#resultadoPesquisa {
+    font-size: 14px;
+    color: #64748b;
+}
+
+#posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.publicacoes {
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #00000010;
+    transition: 0.2s;
+}
+
+.publicacoes:hover {
+    transform: translateY(-4px);
+    border-color: #94a3b8;
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fotoPerfil {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.publicacoes .perfil {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+.publicacoes .perfil p {
+    font-size: 12px;
+    font-weight: bold;
+    color: #263449;
+    margin: 0;
+}
+
+.publicacoes h3 {
+    font-size: 14px;
+    margin: 12px 0;
+    color: #263449;
+}
+
+.publicacoes p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+#usuarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 300px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.Lista {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000010;
+    transition: 0.2s;
+}
+
+.Lista:hover {
+    transform: translateY(-4px);
+    border-color: #94a3b8;
+}
+
+.Lista h3 {
+    font-size: 16px;
+    margin: 0;
+    color: #263449;
+}
+
+.Lista p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+.Lista .fotoPerfil {
+    width: 45px;
+    height: 45px;
+}
+
+#detalhes:not(:empty) {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+#detalhes h2 {
+    font-size: 22px;
+    color: #263449;
+}
+
+#detalhes p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+#detalhes .perfil {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+#detalhes .fotoPerfil {
+    width: 45px;
+    height: 45px;
+}
+
+#detalhes .comentario {
+    background-color: #f3f5f9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #94a3b8;
+    font-size: 14px;
+}
+
+#detalhes h3 {
+    font-size: 18px;
+    color: #263449;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+#inicio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.estatistica {
+    background-color: white;
+    padding: 40px 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #00000010;
+    margin: 0;
+}
+
+.total {
+    grid-column: 1 / -1;
+    background-color: #34465e;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.publicacoes > p {
+    margin: 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
